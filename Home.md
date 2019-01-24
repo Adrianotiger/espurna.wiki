@@ -15,5 +15,5 @@ The web application is the core project of this fork. This app will allow you to
 
 ## [How To Use The Web App](How-To-use-the-Web-App)
 
-## How modify the Web App
+## [How Modify The Web App](How-To-use-the-Web-App)
 
