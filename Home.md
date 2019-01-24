@@ -13,7 +13,7 @@ Once you downloaded everything, you need to create a file "custom.h" in the [con
 
 The web application is the core project of this fork. This app will allow you to control many H801 modules over a single webpage. This webpage can be hosted on the H801 itself (by adding /app to your host address or on a webserver).
 
-## How use the Web App
+## [How To Use The Web App](How-To-use-the-Web-App)
 
 ## How modify the Web App
 
