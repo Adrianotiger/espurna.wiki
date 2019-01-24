@@ -16,6 +16,6 @@ Inside the app directory, you will find a page called combine.html, open this pa
 - create a hex-array
 - write the hex-array as Arduino-variable inside a textbox
 
-Once the text with the array was created, you can copy it and replace the content in the 'app.html.gz.h' file in the [static folder](../tree/dev/code/espurna/static).
+Once the text with the array was created, you can copy it and replace the content in the 'app.h801.html.gz.h' file in the [static folder](../tree/dev/code/espurna/static).
 
 Now you just need to compile again your Arduino-project and the new app will be copied inside the flash.
