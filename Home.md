@@ -1,3 +1,9 @@
+# Project
+The fork is focused on the H801 controller with 4 channels (white up, yellow up, white down, yellow down) and an app to control the modules - many H801 controllers on the same network.
+
+## Connections
+![channels](https://github.com/Adrianotiger/espurna/raw/dev/images/h801_channels.png)
+
 # Compile ESPurna
 To compile this project, you need a lot of 3th-part library and board for the Arduino IDE.
 
